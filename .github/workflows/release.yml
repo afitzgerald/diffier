@@ -46,7 +46,7 @@ jobs:
           echo "tag=$TAG_REF" >> "$GITHUB_OUTPUT"
           echo "version=${TAG_REF#v}" >> "$GITHUB_OUTPUT"
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
 
@@ -91,7 +91,7 @@ jobs:
       # known-good action sidesteps electron-builder's broken keychain path
       # entirely — it then auto-discovers the identity via CSC_IDENTITY_AUTO_DISCOVERY.
       - name: Import code-signing certificate
-        uses: apple-actions/import-codesign-certs@5142e029c445c10ffc7149d172e540235a065466 # v7.0.0
+        uses: apple-actions/import-codesign-certs@288b8ec97b82c66b6f2a6baaf7acc8dfbcbe331c # v7.2.0
         with:
           p12-file-base64: ${{ secrets.CSC_LINK }}
           p12-password: ${{ secrets.CSC_KEY_PASSWORD }}
