@@ -21,7 +21,7 @@
     "notices": "node scripts/third_party_notices.mjs"
   },
   "dependencies": {
-    "monaco-editor": "^0.57.0"
+    "monaco-editor": "^0.58.0"
   },
   "resolutions": {
     "dompurify": "3.4.18",
@@ -30,15 +30,15 @@
   },
   "devDependencies": {
     "@electron/notarize": "^3.1.2",
-    "@shikijs/monaco": "^4.6.0",
+    "@shikijs/monaco": "^4.8.2",
     "@types/node": "^24",
-    "electron": "^45.3.2",
+    "electron": "^45.8.2",
     "electron-builder": "26.18.1",
     "esbuild": "^0.28.2",
-    "mermaid": "^12.3.0",
-    "playwright-core": "^1.65.1",
-    "shiki": "^4.6.0",
-    "typescript": "^7.0.2"
+    "mermaid": "^13.0.0",
+    "playwright-core": "^1.66.1",
+    "shiki": "^4.8.2",
+    "typescript": "^7.1.2"
   },
   "build": {
     "appId": "com.fitzgeraldweb.diffier",
